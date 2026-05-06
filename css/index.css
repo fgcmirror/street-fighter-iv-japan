@@ -1,0 +1,89 @@
+@charset "UTF-8";
+/* CSS Document */
+body {
+background:url(../images/bg_index.jpg) 50% 30px no-repeat #0a0a0a;
+/* overflow-x:hidden;*/
+}
+div#logo {
+padding:5px 10px;
+height:40px;
+}
+.capcom {
+float:right;
+}
+.ps3 {
+margin-top:3px;
+float:left;
+}
+.xbox {
+margin-left:5px;
+float:left;
+}
+
+div.main {
+	padding-top:320px;
+	width:456px;
+	overflow:hidden;
+}
+
+div.main_menu {
+width:230px;
+float:left;
+}
+.menu_btn {
+loat:left;
+margin:2px 0 0 5px;
+}
+div.up_board {
+float:left;
+line-height:1.5;
+margin-left:10px;
+padding:10px 18px;
+width:180px;
+height:226px;
+background:url(../images/up_board.gif) no-repeat;
+filter:alpha(opacity=90); /*IE*/
+-moz-opacity:0.90; /*FF*/
+opacity:0.90;
+}
+div.up_board p {
+margin-bottom:8px;
+}
+div.banner {
+clear:both;
+padding-top:0px;
+width:900px;
+}
+.spec {
+padding-left:10px;
+line-height:1.2;
+color:#CCC;
+}
+.spec_name {
+color:#666;
+}
+div.ecap {
+margin-left:5px;
+padding:2px;
+width:200px;
+float:left;
+font-size:80%;
+border:1px solid #666;
+}
+
+div.ecap img {
+float:right;
+margin-right:5px;
+}
+
+div.link {
+	clear:both;
+	overflow:hidden;
+	margin:5px 0 0 0;
+}
+
+div.link a{
+	display:block;
+	float:left;
+	margin-bottom:6px;
+}

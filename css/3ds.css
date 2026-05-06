@@ -1,0 +1,248 @@
+@charset "utf-8";
+/* CSS Document */
+* {
+margin:0;
+padding:0;
+}
+body {
+color:#333;
+text-align:center;
+font-family: 'メイリオ',Meiryo,'ＭＳ Ｐゴシック','ヒラギノ角ゴ Pro W3','Hiragino Kaku Gothic Pro', verdana, Helvetica,Arial, sans-serif;
+background:url(../images/bg_3DScontents.jpg) center 30px fixed no-repeat #ededed;
+}
+img {
+border:none;
+}
+.txt90 {
+font-size:90%;
+}
+.green {
+color:#669999;
+}
+.gray {
+color:#999;
+}
+p.caution {
+text-indent:-1em;
+padding-left:1em;
+font-size:70%;
+}
+div#container {
+width:900px;
+margin:0px auto;
+text-align:left;
+overflow: hidden;
+background:#FFF;
+font-size:75%;
+line-height:1.6;
+}
+
+div#left {
+float:left;
+width:150px;
+padding:0px 5px 0px 12px;
+}
+div#left img {
+float:left;
+}
+div#right {
+float:left;
+width:700px;
+padding:0px 15px 10px 15px;
+}
+div.board {
+background:url(../images/event_board.jpg) repeat-y;
+width:570px;
+margin:15px 0px;
+padding:10px 15px 20px 15px;
+border:solid 1px #666;
+}
+.event_t {
+font-size:75%;
+line-height:1.5;
+}
+.event_t td {
+padding:5px;
+}
+table.event {
+font-size:75%;
+line-height:1.6;
+width:600px;
+}
+.event td {
+padding:5px;
+}
+.glay {
+background:#CCC;
+}
+.black {
+background:#f6f6f6;
+}
+a {
+color:#F00;
+text-decoration:none;
+}
+
+a:visited {
+color:#F00;
+text-decoration:none;
+}
+
+a:hover {
+color:#F00;
+text-decoration:underline;
+}
+.totop {
+clear:both;
+text-align:right;
+padding-right:20px;
+}
+.totop a {
+color:#669966;
+text-decoration:underline;
+}
+.totop a:hover {
+color:#669966;
+text-decoration:underline;
+}
+.totop a:visited {
+color:#669966;
+text-decoration:underline;
+}
+
+.team {
+margin:5px 0px;
+height:213px;
+padding-left:20px;
+}
+.team img {	
+float:right;
+}
+.team p {
+line-height:1.8;
+padding:10px;
+}
+.event_title {
+border-left:8px #FF0 solid;
+padding-left:5px;
+font-weight:bold;
+color:#FF0;
+font-size:120%
+}
+div.menu {
+float:left;
+width:280px;
+margin-top:12px;
+margin-right:4px;
+}
+div#container ul {
+font-size:75%;
+line-height:1.4;
+padding-left:15px;
+}
+div.menu_chara {
+margin-top:10px;
+}
+div.menu_chara img {
+margin-top:8px;
+}
+address {
+font-style:normal;
+color:#999999;
+font-family:Arial, Helvetica, sans-serif;
+margin:3px auto;
+font-size:75%;
+} 
+dd {
+text-indent:-1em;
+padding-left:1em;
+color:#FFC;
+}
+#gallery {
+clear:both;
+}
+#gallery p {
+font-size:60%;
+margin-right:25px;
+text-align:right;
+clear:both;
+}
+#gallery ul {
+list-style: none;
+}
+#gallery ul li {
+display: inline;
+float:left;
+height:80px;
+width:120px;
+margin-left:20px;
+margin-bottom:5px;
+}
+
+.person {
+float:left;
+width:280px;
+margin-top:15px;
+}
+.person p {
+margin-left:10px;
+}
+.icon {
+clear:both;
+padding-left:30px;
+}
+.icon img {
+margin-left:8px;
+}
+div#link {
+clear:both;
+width:100%;
+overflow: hidden;
+padding:10px 0px;
+text-align:center;
+}
+.ds_system {
+	float:left;
+	width:200px;
+	height:360px;
+	background:url(../images/3DS_bg_ch.jpg) bottom no-repeat;
+}
+.ds_system1 {
+	float:left;
+	width:200px;
+	height:260px;
+	background:url(../images/3DS_bg_ch.jpg) bottom no-repeat;
+}
+.ds_system2 {
+	float:left;
+	width:200px;
+	height:300px;
+	background:url(../images/3DS_bg_ch.jpg) bottom no-repeat;
+}
+.ds_system p {
+	margin:5px;
+}
+.ds_system1 p {
+	margin:5px;
+}
+.ds_system2 p {
+	margin:5px;
+}
+
+.ds_chara {
+	float:left;
+	width:200px;
+	height:230px;
+	margin:0px 15px;
+	background:url(../images/3DS_bg_ch.jpg) bottom no-repeat;
+}
+.ds_chara p {
+	margin:5px;
+}
+.develop {
+	padding-top:8px;
+	font-size:70%;
+	text-align:right;
+	clear:both;
+	color:#999;
+}

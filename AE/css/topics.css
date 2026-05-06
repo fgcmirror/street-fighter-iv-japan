@@ -1,0 +1,27 @@
+@charset "utf-8";
+
+#sketchbox1{
+	width:100%;
+	/*height:1450px;*/
+	text-align: center;
+	z-index:10;
+	margin:0 auto;
+}
+
+#closeBtn{
+	clear:both;
+	margin:5px;
+	text-align:center;
+	font-size:80%;
+}
+#closeBtn a:link{
+	color: #FC0;
+}
+#closeBtn a:visited{
+	color: #FC0;
+}
+#closeBtn a:hover{
+	color:#F90;
+	text-decoration: none;
+	clear:both;
+}

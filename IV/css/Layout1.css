@@ -1,0 +1,91 @@
+BODY {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-TOP: 0px; FONT-FAMILY: "ＭＳ Ｐゴシック", Osaka, "ヒラギノ角ゴ Pro W3", sans-serif; TEXT-ALIGN: center; background: url("../images/back.jpg")  50% 0 no-repeat #000;
+}
+#wrapper {
+	PADDING-RIGHT: 0px;
+	PADDING-LEFT: 0px;
+	PADDING-BOTTOM: 0px;
+	MARGIN: 0px auto;
+	WIDTH: 900px;
+	PADDING-TOP: 0px;
+	POSITION: relative;
+	TEXT-ALIGN: left;
+}
+#thumbnail {
+	padding-top:8px;
+	margin-left:20px;
+	clear:both;
+}
+#movie {
+	padding-top:6px;
+	padding-left:20px;
+	margin-top:6px;
+	margin-left:20px;
+	clear:both;
+	width:400px;
+	height:50px;
+}
+#movie2 {
+	padding-top:6px;
+	padding-left:20px;
+	margin-top:6px;
+	margin-left:30px;
+	clear:both;
+	width:400px;
+	height:50px;
+	background:url(../images/tournamentpage_title.jpg) no-repeat;
+}
+#movie a:link {
+	color:#FFFFFF;
+}
+#movie a:hover {
+	color:#FF0000;
+}
+.cellbackground {
+	background: url("../images/trailer_13.jpg") no-repeat bottom right;
+}
+.style1 {
+	color: #CCCCCC;
+	font-size: 12px;
+	/*padding-top:18px;
+	padding-right:12px;*/
+	line-height:1.3;
+}
+.style2 {
+	color: #CCCCCC;
+	font-size: 12px;
+	line-height:1.3;
+	background:#790000;
+	padding:5px;
+}
+.style3 {
+	color: #CCCCCC;
+	font-size: 12px;
+	line-height:1.3;
+	padding:5px;
+}
+.pic {
+	margin-right:12px;
+	float:left;
+}
+
+.totop {
+	font-size: 12px;
+	padding-right:100px;
+	padding-top:20px;
+	text-align:right;
+}
+A:link {
+	color:#990000;
+}
+A:visited {
+	color:#990000;
+}
+A:hover {
+	color:#FF6600;
+}
+#footer {
+	padding-top:25px;
+	padding-bottom:15px;
+	text-align:center;
+}

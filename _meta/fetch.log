@@ -1,0 +1,569 @@
+--2026-05-05 13:08:54--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/
+Resolving web.archive.org (web.archive.org)... 207.241.237.3
+Connecting to web.archive.org (web.archive.org)|207.241.237.3|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 12265 (12K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/index.html’
+
+     0K .......... .                                          100%  835M=0s
+
+2026-05-05 13:08:56 (835 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/index.html’ saved [12265/12265]
+
+--2026-05-05 13:08:56--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/css/common.css
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406001615id_/http://www.capcom.co.jp/sf4/css/common.css [following]
+--2026-05-05 13:08:57--  https://web.archive.org/web/20130406001615id_/http://www.capcom.co.jp/sf4/css/common.css
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 3177 (3.1K) [text/css]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/css/common.css’
+
+     0K ...                                                   100%  505M=0s
+
+2026-05-05 13:08:58 (505 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/css/common.css’ saved [3177/3177]
+
+--2026-05-05 13:08:58--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/css/index.css
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406041633id_/http://www.capcom.co.jp/sf4/css/index.css [following]
+--2026-05-05 13:08:59--  https://web.archive.org/web/20130406041633id_/http://www.capcom.co.jp/sf4/css/index.css
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1222 (1.2K) [text/css]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/css/index.css’
+
+     0K .                                                     100%  583M=0s
+
+2026-05-05 13:09:00 (583 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/css/index.css’ saved [1222/1222]
+
+--2026-05-05 13:09:00--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/css/topics.css
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406012915id_/http://www.capcom.co.jp/sf4/css/topics.css [following]
+--2026-05-05 13:09:01--  https://web.archive.org/web/20130406012915id_/http://www.capcom.co.jp/sf4/css/topics.css
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 339 [text/css]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/css/topics.css’
+
+     0K                                                       100% 80.8M=0s
+
+2026-05-05 13:09:02 (80.8 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/css/topics.css’ saved [339/339]
+
+--2026-05-05 13:09:03--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/favicon.ico
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406034537id_/http://www.capcom.co.jp/sf4/images/favicon.ico [following]
+--2026-05-05 13:09:03--  https://web.archive.org/web/20130406034537id_/http://www.capcom.co.jp/sf4/images/favicon.ico
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 4286 (4.2K) [image/x-icon]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/favicon.ico’
+
+     0K ....                                                  100%  511M=0s
+
+2026-05-05 13:09:04 (511 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/favicon.ico’ saved [4286/4286]
+
+--2026-05-05 13:09:04--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/js/preload.js
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130405231850id_/http://www.capcom.co.jp/sf4/js/preload.js [following]
+--2026-05-05 13:09:05--  https://web.archive.org/web/20130405231850id_/http://www.capcom.co.jp/sf4/js/preload.js
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1076 (1.1K) [application/javascript]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/js/preload.js’
+
+     0K .                                                     100% 1.00G=0s
+
+2026-05-05 13:09:06 (1.00 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/js/preload.js’ saved [1076/1076]
+
+--2026-05-05 13:09:06--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/js/topics.js
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130405231530id_/http://www.capcom.co.jp/sf4/js/topics.js [following]
+--2026-05-05 13:09:07--  https://web.archive.org/web/20130405231530id_/http://www.capcom.co.jp/sf4/js/topics.js
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1859 (1.8K) [application/javascript]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/js/topics.js’
+
+     0K .                                                     100%  253M=0s
+
+2026-05-05 13:09:08 (253 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/js/topics.js’ saved [1859/1859]
+
+--2026-05-05 13:09:08--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/logo_3ds.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130405225931id_/http://www.capcom.co.jp/sf4/images/logo_3ds.gif [following]
+--2026-05-05 13:09:09--  https://web.archive.org/web/20130405225931id_/http://www.capcom.co.jp/sf4/images/logo_3ds.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 2744 (2.7K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/logo_3ds.gif’
+
+     0K ..                                                    100%  436M=0s
+
+2026-05-05 13:09:10 (436 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/logo_3ds.gif’ saved [2744/2744]
+
+--2026-05-05 13:09:11--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/banner_streetfighter.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406035517id_/http://www.capcom.co.jp/sf4/images/banner_streetfighter.jpg [following]
+--2026-05-05 13:09:11--  https://web.archive.org/web/20130406035517id_/http://www.capcom.co.jp/sf4/images/banner_streetfighter.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 52455 (51K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_streetfighter.jpg’
+
+     0K .......... .......... .......... .......... .......... 97%  286K 0s
+    50K .                                                     100% 24.5K=0.2s
+
+2026-05-05 13:09:12 (293 KB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_streetfighter.jpg’ saved [52455/52455]
+
+--2026-05-05 13:09:13--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/banner_sfxtk.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406012926id_/http://www.capcom.co.jp/sf4/images/banner_sfxtk.jpg [following]
+--2026-05-05 13:09:13--  https://web.archive.org/web/20130406012926id_/http://www.capcom.co.jp/sf4/images/banner_sfxtk.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 51418 (50K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_sfxtk.jpg’
+
+     0K .......... .......... .......... .......... .......... 99%  271K 0s
+    50K                                                       100% 4.26K=0.2s
+
+2026-05-05 13:09:14 (272 KB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_sfxtk.jpg’ saved [51418/51418]
+
+--2026-05-05 13:09:15--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/character.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406010117id_/http://www.capcom.co.jp/sf4/character.html [following]
+--2026-05-05 13:09:16--  https://web.archive.org/web/20130406010117id_/http://www.capcom.co.jp/sf4/character.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 9721 (9.5K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/character.html’
+
+     0K .........                                             100%  843M=0s
+
+2026-05-05 13:09:16 (843 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/character.html’ saved [9721/9721]
+
+--2026-05-05 13:09:17--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/system.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406003101id_/http://www.capcom.co.jp/sf4/system.html [following]
+--2026-05-05 13:09:18--  https://web.archive.org/web/20130406003101id_/http://www.capcom.co.jp/sf4/system.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 33674 (33K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/system.html’
+
+     0K .......... .......... .......... ..                   100% 57.2M=0.001s
+
+2026-05-05 13:09:18 (57.2 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/system.html’ saved [33674/33674]
+
+--2026-05-05 13:09:19--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/trailer.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130329073959id_/http://www.capcom.co.jp/sf4/trailer.html [following]
+--2026-05-05 13:09:20--  https://web.archive.org/web/20130329073959id_/http://www.capcom.co.jp/sf4/trailer.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 4560 (4.5K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/trailer.html’
+
+     0K ....                                                  100% 1.06G=0s
+
+2026-05-05 13:09:20 (1.06 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/trailer.html’ saved [4560/4560]
+
+--2026-05-05 13:09:21--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/dojo.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130405224912id_/http://www.capcom.co.jp/sf4/dojo.html [following]
+--2026-05-05 13:09:22--  https://web.archive.org/web/20130405224912id_/http://www.capcom.co.jp/sf4/dojo.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 8360 (8.2K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/dojo.html’
+
+     0K ........                                              100%  997M=0s
+
+2026-05-05 13:09:22 (997 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/dojo.html’ saved [8360/8360]
+
+--2026-05-05 13:09:23--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/3DS/index.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406030314id_/http://www.capcom.co.jp/sf4/3DS/index.html [following]
+--2026-05-05 13:09:24--  https://web.archive.org/web/20130406030314id_/http://www.capcom.co.jp/sf4/3DS/index.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 14401 (14K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/3DS/index.html’
+
+     0K .......... ....                                       100% 1.92G=0s
+
+2026-05-05 13:09:24 (1.92 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/3DS/index.html’ saved [14401/14401]
+
+--2026-05-05 13:09:25--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/AC/index.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406031833id_/http://www.capcom.co.jp/sf4/AC/index.html [following]
+--2026-05-05 13:09:26--  https://web.archive.org/web/20130406031833id_/http://www.capcom.co.jp/sf4/AC/index.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 8527 (8.3K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/AC/index.html’
+
+     0K ........                                              100% 1.59G=0s
+
+2026-05-05 13:09:26 (1.59 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/AC/index.html’ saved [8527/8527]
+
+--2026-05-05 13:09:27--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/rss/index.xml
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130405221811id_/http://www.capcom.co.jp/sf4/rss/index.xml [following]
+--2026-05-05 13:09:28--  https://web.archive.org/web/20130405221811id_/http://www.capcom.co.jp/sf4/rss/index.xml
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 115217 (113K) [application/xml]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/rss/index.xml’
+
+     0K .......... .......... .......... .......... .......... 44%  287K 0s
+    50K .......... .......... .......... .......... .......... 88%  285K 0s
+   100K .......... ..                                         100%  144M=0.4s
+
+2026-05-05 13:09:29 (321 KB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/rss/index.xml’ saved [115217/115217]
+
+--2026-05-05 13:09:29--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/rss.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406025758id_/http://www.capcom.co.jp/sf4/images/rss.gif [following]
+--2026-05-05 13:09:30--  https://web.archive.org/web/20130406025758id_/http://www.capcom.co.jp/sf4/images/rss.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1632 (1.6K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/rss.gif’
+
+     0K .                                                     100%  389M=0s
+
+2026-05-05 13:09:31 (389 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/rss.gif’ saved [1632/1632]
+
+--2026-05-05 13:09:32--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/bn_ae_update_130323.png
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130502142705id_/http://www.capcom.co.jp/sf4/images/bn_ae_update_130323.png [following]
+--2026-05-05 13:09:33--  https://web.archive.org/web/20130502142705id_/http://www.capcom.co.jp/sf4/images/bn_ae_update_130323.png
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 94211 (92K) [image/png]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/bn_ae_update_130323.png’
+
+     0K .......... .......... .......... .......... .......... 54%  282K 0s
+    50K .......... .......... .......... .......... ..        100%  380M=0.2s
+
+2026-05-05 13:09:33 (518 KB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/bn_ae_update_130323.png’ saved [94211/94211]
+
+--2026-05-05 13:09:34--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/ver2012.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406014738id_/http://www.capcom.co.jp/sf4/ver2012.html [following]
+--2026-05-05 13:09:35--  https://web.archive.org/web/20130406014738id_/http://www.capcom.co.jp/sf4/ver2012.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 110052 (107K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/ver2012.html’
+
+     0K .......... .......... .......... .......... .......... 46%  284K 0s
+    50K .......... .......... .......... .......... .......... 93%  287K 0s
+   100K .......                                               100%  149K=0.4s
+
+2026-05-05 13:09:36 (307 KB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/ver2012.html’ saved [110052/110052]
+
+--2026-05-05 13:09:36--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/banner_ver2012.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406002526id_/http://www.capcom.co.jp/sf4/images/banner_ver2012.gif [following]
+--2026-05-05 13:09:37--  https://web.archive.org/web/20130406002526id_/http://www.capcom.co.jp/sf4/images/banner_ver2012.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 32326 (32K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_ver2012.gif’
+
+     0K .......... .......... .......... .                    100% 25.5M=0.001s
+
+2026-05-05 13:09:38 (25.5 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_ver2012.gif’ saved [32326/32326]
+
+--2026-05-05 13:09:38--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/banner_blog2.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406014522id_/http://www.capcom.co.jp/sf4/images/banner_blog2.gif [following]
+--2026-05-05 13:09:39--  https://web.archive.org/web/20130406014522id_/http://www.capcom.co.jp/sf4/images/banner_blog2.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 30001 (29K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_blog2.gif’
+
+     0K .......... .......... .........                       100%  229M=0s
+
+2026-05-05 13:09:40 (229 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_blog2.gif’ saved [30001/30001]
+
+--2026-05-05 13:09:40--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/bn_akitaikai_sf4ae.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406030835id_/http://www.capcom.co.jp/sf4/images/bn_akitaikai_sf4ae.jpg [following]
+--2026-05-05 13:09:41--  https://web.archive.org/web/20130406030835id_/http://www.capcom.co.jp/sf4/images/bn_akitaikai_sf4ae.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 24612 (24K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/bn_akitaikai_sf4ae.jpg’
+
+     0K .......... .......... ....                            100%  197M=0s
+
+2026-05-05 13:09:42 (197 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/bn_akitaikai_sf4ae.jpg’ saved [24612/24612]
+
+--2026-05-05 13:09:42--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/banner_chronicle.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406022906id_/http://www.capcom.co.jp/sf4/images/banner_chronicle.jpg [following]
+--2026-05-05 13:09:43--  https://web.archive.org/web/20130406022906id_/http://www.capcom.co.jp/sf4/images/banner_chronicle.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 22865 (22K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_chronicle.jpg’
+
+     0K .......... .......... ..                              100% 18.1M=0.001s
+
+2026-05-05 13:09:44 (18.1 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_chronicle.jpg’ saved [22865/22865]
+
+--2026-05-05 13:09:44--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/tournament.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406020555id_/http://www.capcom.co.jp/sf4/tournament.html [following]
+--2026-05-05 13:09:45--  https://web.archive.org/web/20130406020555id_/http://www.capcom.co.jp/sf4/tournament.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 104514 (102K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/tournament.html’
+
+     0K .......... .......... .......... .......... .......... 48%  285K 0s
+    50K .......... .......... .......... .......... .......... 97%  288K 0s
+   100K ..                                                    100% 41.3K=0.3s
+
+2026-05-05 13:09:46 (293 KB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/tournament.html’ saved [104514/104514]
+
+--2026-05-05 13:09:46--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/banner_summer.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406034650id_/http://www.capcom.co.jp/sf4/images/banner_summer.jpg [following]
+--2026-05-05 13:09:47--  https://web.archive.org/web/20130406034650id_/http://www.capcom.co.jp/sf4/images/banner_summer.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 17085 (17K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_summer.jpg’
+
+     0K .......... ......                                     100%  138M=0s
+
+2026-05-05 13:09:48 (138 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_summer.jpg’ saved [17085/17085]
+
+--2026-05-05 13:09:48--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/collector.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130405234725id_/http://www.capcom.co.jp/sf4/collector.html [following]
+--2026-05-05 13:09:49--  https://web.archive.org/web/20130405234725id_/http://www.capcom.co.jp/sf4/collector.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 6858 (6.7K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/collector.html’
+
+     0K ......                                                100%  595M=0s
+
+2026-05-05 13:09:50 (595 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/collector.html’ saved [6858/6858]
+
+--2026-05-05 13:09:50--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/banner_goods.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406004203id_/http://www.capcom.co.jp/sf4/images/banner_goods.jpg [following]
+--2026-05-05 13:09:51--  https://web.archive.org/web/20130406004203id_/http://www.capcom.co.jp/sf4/images/banner_goods.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 23263 (23K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_goods.jpg’
+
+     0K .......... .......... ..                              100% 21.2M=0.001s
+
+2026-05-05 13:09:52 (21.2 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_goods.jpg’ saved [23263/23263]
+
+--2026-05-05 13:09:52--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/banner_mhf.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406004804id_/http://www.capcom.co.jp/sf4/images/banner_mhf.jpg [following]
+--2026-05-05 13:09:53--  https://web.archive.org/web/20130406004804id_/http://www.capcom.co.jp/sf4/images/banner_mhf.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 27247 (27K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_mhf.jpg’
+
+     0K .......... .......... ......                          100%  234M=0s
+
+2026-05-05 13:09:54 (234 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_mhf.jpg’ saved [27247/27247]
+
+--2026-05-05 13:09:55--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/premium.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406022935id_/http://www.capcom.co.jp/sf4/premium.html [following]
+--2026-05-05 13:09:56--  https://web.archive.org/web/20130406022935id_/http://www.capcom.co.jp/sf4/premium.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 17115 (17K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/premium.html’
+
+     0K .......... ......                                     100%  157M=0s
+
+2026-05-05 13:09:57 (157 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/premium.html’ saved [17115/17115]
+
+--2026-05-05 13:09:58--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/banner_premium.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406024805id_/http://www.capcom.co.jp/sf4/images/banner_premium.jpg [following]
+--2026-05-05 13:09:59--  https://web.archive.org/web/20130406024805id_/http://www.capcom.co.jp/sf4/images/banner_premium.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 19735 (19K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_premium.jpg’
+
+     0K .......... .........                                  100%  145M=0s
+
+2026-05-05 13:09:59 (145 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_premium.jpg’ saved [19735/19735]
+
+--2026-05-05 13:10:00--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/cheer.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406034707id_/http://www.capcom.co.jp/sf4/cheer.html [following]
+--2026-05-05 13:10:01--  https://web.archive.org/web/20130406034707id_/http://www.capcom.co.jp/sf4/cheer.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 3942 (3.8K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/cheer.html’
+
+     0K ...                                                   100% 1.22G=0s
+
+2026-05-05 13:10:01 (1.22 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/cheer.html’ saved [3942/3942]
+
+--2026-05-05 13:10:01--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/banner_cheer.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406014409id_/http://www.capcom.co.jp/sf4/images/banner_cheer.jpg [following]
+--2026-05-05 13:10:02--  https://web.archive.org/web/20130406014409id_/http://www.capcom.co.jp/sf4/images/banner_cheer.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 15143 (15K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_cheer.jpg’
+
+     0K .......... ....                                       100%  307M=0s
+
+2026-05-05 13:10:03 (307 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_cheer.jpg’ saved [15143/15143]
+
+--2026-05-05 13:10:03--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/ps.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406014948id_/http://www.capcom.co.jp/sf4/ps.html [following]
+--2026-05-05 13:10:05--  https://web.archive.org/web/20130406014948id_/http://www.capcom.co.jp/sf4/ps.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 5077 (5.0K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/ps.html’
+
+     0K ....                                                  100%  968M=0s
+
+2026-05-05 13:10:05 (968 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/ps.html’ saved [5077/5077]
+
+--2026-05-05 13:10:06--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/banner_ps.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406010053id_/http://www.capcom.co.jp/sf4/images/banner_ps.jpg [following]
+--2026-05-05 13:10:07--  https://web.archive.org/web/20130406010053id_/http://www.capcom.co.jp/sf4/images/banner_ps.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 16905 (17K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_ps.jpg’
+
+     0K .......... ......                                     100% 90.1M=0s
+
+2026-05-05 13:10:07 (90.1 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_ps.jpg’ saved [16905/16905]
+
+--2026-05-05 13:10:08--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/campaign.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406015948id_/http://www.capcom.co.jp/sf4/campaign.html [following]
+--2026-05-05 13:10:09--  https://web.archive.org/web/20130406015948id_/http://www.capcom.co.jp/sf4/campaign.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 7890 (7.7K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/campaign.html’
+
+     0K .......                                               100% 2.45G=0s
+
+2026-05-05 13:10:09 (2.45 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/campaign.html’ saved [7890/7890]
+
+--2026-05-05 13:10:09--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/banner_campaign.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406034634id_/http://www.capcom.co.jp/sf4/images/banner_campaign.jpg [following]
+--2026-05-05 13:10:11--  https://web.archive.org/web/20130406034634id_/http://www.capcom.co.jp/sf4/images/banner_campaign.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 20201 (20K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_campaign.jpg’
+
+     0K .......... .........                                  100% 20.9M=0.001s
+
+2026-05-05 13:10:11 (20.9 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_campaign.jpg’ saved [20201/20201]
+
+--2026-05-05 13:10:12--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/event.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130405010809id_/http://www.capcom.co.jp/sf4/event.html [following]
+--2026-05-05 13:10:13--  https://web.archive.org/web/20130405010809id_/http://www.capcom.co.jp/sf4/event.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 12295 (12K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/event.html’
+
+     0K .......... ..                                         100%  838M=0s
+
+2026-05-05 13:10:13 (838 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/event.html’ saved [12295/12295]
+
+--2026-05-05 13:10:14--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/banner_tournament.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406025405id_/http://www.capcom.co.jp/sf4/images/banner_tournament.jpg [following]
+--2026-05-05 13:10:15--  https://web.archive.org/web/20130406025405id_/http://www.capcom.co.jp/sf4/images/banner_tournament.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 21215 (21K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_tournament.jpg’
+
+     0K .......... ..........                                 100% 95.9M=0s
+
+2026-05-05 13:10:15 (95.9 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/banner_tournament.jpg’ saved [21215/21215]
+
+--2026-05-05 13:10:16--  https://web.archive.org/web/20130328042129id_/http://www.capcom.co.jp/sf4/images/CERO_B.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130406024700id_/http://www.capcom.co.jp/sf4/images/CERO_B.gif [following]
+--2026-05-05 13:10:17--  https://web.archive.org/web/20130406024700id_/http://www.capcom.co.jp/sf4/images/CERO_B.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1427 (1.4K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/CERO_B.gif’
+
+     0K .                                                     100%  272M=0s
+
+2026-05-05 13:10:17 (272 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-iv-japan/.cache/wget/web.archive.org/web/20130328042129id_/http:/www.capcom.co.jp/sf4/images/CERO_B.gif’ saved [1427/1427]
+
+FINISHED --2026-05-05 13:10:17--
+Total wall clock time: 1m 23s
+Downloaded: 40 files, 938K in 1.6s (589 KB/s)

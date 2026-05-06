@@ -1,0 +1,64 @@
+﻿
+
+/*************************************************************
+コンテンツ用映像枠
+*************************************************************/
+
+.movie_contents {
+	width:100%;
+	/*border:solid 1px #666;*/
+	overflow:hidden;
+}
+
+.movie_contents a{
+	width:100%;
+	display:block;
+	position:relative;
+	margin:-28px 0 0 0;
+	z-index:10;
+}
+
+.movie_contents p{
+	/*border-top:solid 1px #666;*/
+	text-align:center;
+	font-size:1.3em;
+	margin:-40px 0 0 0;
+	position:relative;
+	z-index:20;
+}
+
+
+.movie_contents .btn_play{
+	width:100%;
+	height:40px;
+	text-align:center;
+	display:block;
+	position:absolute;
+	top:50%;
+	left:0;
+	margin:-20px 0 0 0;
+}
+
+.movie_contents a .option{
+	display:block;
+	width:115px;
+	height:1.2em;
+	text-align:center;
+	padding:3px;
+	position:absolute;
+	top:0;
+	left:0;
+	z-index:100;
+	background-color:#007dbb;
+	border:solid 2px #61c1ef;
+	color:#fff;
+	font-weight:bold;
+	font-size:13px;
+}
+
+
+
+
+
+
+

@@ -1,0 +1,254 @@
+@charset "utf-8";
+/* CSS Document */
+
+#page{
+	margin:0;
+}
+#page {
+
+}
+
+.mk_rc01{
+	background-image:url(../images/mk_rc01.png);
+	background-repeat:no-repeat;
+	background-position:right bottom;
+	background-size:auto auto;
+	-webkit-background-size:auto auto;
+	-moz-background-size:auto auto;
+	-o-background-size:auto auto;
+	-ms-background-size:auto auto;
+}
+
+.bn_box01{
+	position:relative;
+
+}
+
+.bn_box01 a{
+	padding:1px;
+	display:block;
+}
+
+.bn_box01 span{
+	width:100%;
+	position:absolute;
+	bottom:0;
+	left:0;
+}
+
+/**********************************************************
+ヘッダーエリア
+**********************************************************/
+#header_area {
+	position:relative;
+}
+
+
+
+/**********************************************************
+ニュース
+**********************************************************/
+
+.news ul{
+	border-top:solid 1px #777;
+}
+
+.news ul li{
+	border-bottom:solid 1px #777;
+	padding:5px 8px 5px 0;
+}
+
+.news ul li div{
+	padding:0 30px 0 10px;
+	position:relative;
+}
+
+.news ul li a{
+	display:block;
+	width:100%;
+	height:100%;
+	min-height:72px;
+}
+
+.news ul li a .mk_right{
+	position:absolute;
+	top:0;
+	right:0;
+	display:block;
+	height:100%;
+	width:21px;
+}
+
+.news ul li a .mk_right img{
+	max-height:100%;
+	vertical-align:middle;
+	line-height:100%;
+}
+
+
+/**********************************************************
+特別枠
+**********************************************************/
+
+.ext_block01{
+	margin:25px auto 0 auto;
+	padding:9px;
+	border:solid 5px #777;
+	text-align:left;
+}
+
+
+/**********************************************************
+スペック
+**********************************************************/
+
+#spec dd{
+	color:#ccc;
+}
+
+#spec img{
+	vertical-align:middle;
+}
+
+
+/**********************************************************
+ムービー
+**********************************************************/
+.movie{
+	padding:25px 0 25px 0;
+}
+
+.movie div{
+	overflow:hidden;
+	border:solid 1px #777;
+}
+
+
+.movie a{
+	margin:-2em 0 0 0;
+	display:block;
+	position:relative;
+}
+
+.movie p{
+	display:block;
+/*	border:solid 1px #777;*/
+	margin:-2em 0 0 0;
+	padding:2px 0 0 0;
+	text-align:center;
+	position:relative;
+	z-index:20;
+	color: #f00;
+}
+
+.movie p span{
+	display:block;
+	padding:2px 0 0 0;
+	border-top:solid 1px #777;
+}
+
+.movie a .ss{
+	width:100%;
+	position:relative;
+	z-index:10;
+}
+
+.movie a .btn_play{
+	width:100px;
+	height:60px;
+	position:absolute;
+	top:50%;
+	left:50%;
+	margin:-30px 0 0 -54px;
+	z-index:20;
+}
+
+.movie a .option{
+	display:block;
+	width:200px;
+	height:1.2em;
+	line-height:1.2em;	
+	text-align:center;
+	padding:3px;
+	position:absolute;
+	top:2.3em;
+	left:0;
+	z-index:100;
+	background-color:#007dbb;
+	border:solid 2px #61c1ef;
+	color:#fff;
+	font-weight:bold;
+	font-size:12px;
+}
+
+
+/**********************************************************
+プロダクト
+**********************************************************/
+
+.product{
+	padding:0 0 20px 0;
+}
+
+.product ul{
+	border:solid 5px #900;
+	border-bottom:none;
+}
+
+.product ul li{
+	border-bottom:solid 5px #900;
+}
+
+.product ul li a{
+	display:block;
+	width:100%;
+	height:100%;
+	position:relative;
+}
+
+.product ul .txt_rb{
+	display:block;
+	position:absolute;
+	bottom:0;
+	right:0;
+	padding:5px;
+}
+
+.product ul .txt_lb{
+	display:block;
+	position:absolute;
+	bottom:0;
+	left:0;
+	padding:5px;
+}
+
+.product ul .txt_box{
+	display:block;
+	position:absolute;
+	top:0;
+	right:0;
+	padding:2px;
+	background-color:#900;
+	color:#fff;
+	text-align:center;
+}
+
+/**********************************************************
+新キャラ
+**********************************************************/
+
+.new-chara{
+	padding:0 0 20px 0;
+}
+
+.new-chara ul{
+	
+}
+
+.new-chara ul li{
+	margin:-15px 0 0 0;
+}
+
+
+
+

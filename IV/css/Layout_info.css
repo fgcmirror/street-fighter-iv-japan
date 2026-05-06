@@ -1,0 +1,98 @@
+BODY {
+MARGIN: 0px;
+PADDING: 0px;
+TEXT-ALIGN: center;
+background:#FFFFFF url(../images/cs_back.jpg) repeat-x;
+}
+#wrapper {
+	PADDING-RIGHT: 0px;
+	PADDING-LEFT: 0px;
+	PADDING-BOTTOM: 0px;
+	MARGIN: 0px auto;
+	WIDTH: 900px;
+	PADDING-TOP: 0px;
+	POSITION: relative;
+	TEXT-ALIGN: left;
+}
+#footer {
+CLEAR: both;
+PADDING-RIGHT: 0px;
+PADDING-LEFT: 0px;
+PADDING-BOTTOM:
+10px; MARGIN: 0px;
+WIDTH: 900px;
+PADDING-TOP: 10px;
+text-align:center;
+}
+#wrapper img{
+border:0px;
+}
+#wrapper ul{
+list-style:none;
+margin:10px 0px 0px 10px;
+padding:0px;
+height:400px;
+}
+#wrapper .side_menu{
+width:243px;
+float:left;
+}
+#wrapper .main_content{
+background:url(../images/cross.jpg);
+
+margin:10px;
+padding:15px;
+width:590px;
+float:left;
+border:1px solid #E4EAEB;
+display:table;
+}
+#wrapper .main_content .content{
+height:40px;
+margin:10px 0px;
+}
+h1{
+margin:0px;
+padding-top:10px;
+text-align:center;
+}
+h2{
+margin:0px;
+padding:10px 0px;
+font-size:18px;
+color:#FF3300;
+line-height:1.2em;
+}
+.style1 {
+color:#A90000;
+font-weight: bold;
+}
+.style2 {
+font-size:12px;
+margin:0px;
+padding:0px 7px;
+}
+.style3 {
+color:#0000A0;
+font-size:12px;
+font-weight:bold;
+}
+.style4 {
+font-size: 18px;
+}
+.totop {
+font-size: 12px;
+padding:5px 60px 10px 7px;
+text-align:right;
+margin:0px;
+line-height:1.5em;
+}
+A:link {
+	color:#0048ff;
+}
+A:visited {
+	color:#0048ff;
+}
+A:hover {
+color:#FF8000;
+}

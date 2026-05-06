@@ -1,0 +1,355 @@
+@charset "utf-8";
+/*コンテンツ関連CSS
+------------------------------------------------------------ */
+* {
+	margin: 0px;
+	border: 0px;
+	padding: 0px;
+}
+.ind2nd em, .ind2ndAtv span em {
+	display: inline;
+	color: #FF0000;
+	font-style: normal;
+	font-size: 10px;
+	padding-left: 2px;
+	font-size: 90%
+}
+body {
+	margin: 0px;
+	background: #f1f1f1 url(../img_common/common/bg_header_gui_main2.jpg) repeat-x top;
+	text-align: center;
+}
+h1 {
+	margin-bottom: 0px;
+}
+h2 {
+	padding: 12px 0px 0px 0px;
+}
+h2.titleIMG {
+	padding: 0px 0px 0px 0px;
+	clear: both;
+}
+h3 {
+	padding: 6px 0px 0px 13px;
+	font-weight: normal;
+}
+h3.titleIMG, p.titleIMG {
+	padding: 0px 0px 0px 0px;
+	clear: both;
+}
+.header-UI {
+	height:90px;
+	background:url(../img_common/gameportal/bg_header_gui_main.jpg) no-repeat top center;
+	text-align:center; 
+}
+
+#mainBodyBTT {
+	/**background: #EEEEEE url(../img_common/game/bg_main.jpg) 0px 0px;
+	background: url(../img_common/bg.jpg) no-repeat center top;**/
+}
+
+.whatsnew {
+	line-height: 1.8;
+}
+/************************コンテンツ全体枠************************************/
+/**本体941px：背景左メニュー右側ドロップシャドウ**/
+#mainBodyBG {
+	width: 941px;
+	background: #EEEEEE url(../img_common/game/bg_mainbody.jpg) repeat-y 0px 0px;
+	margin: auto;
+	clear: both;
+}
+/**本体941px：背景左メニュードロップシャドウＲに消えるドロップシャドウ**/
+#mainBody {
+	width: 941px;
+	background: url(../img_common/game/bg_body_left.jpg) no-repeat 0px bottom;
+	margin: auto;
+}
+/**コンテンツ748px：背景グリッド**/
+#mainBody-Contents {
+	float: right;
+	width: 748px;
+	text-align: center;
+	background: #EEEEEE url(../img_common/topics/bg_panel.jpg) repeat-y 0px 182px;
+}
+/**コンテンツ193px：背景パネル**/
+#mainBody-Left {
+	float: left;
+	width: 193px;
+	text-align: left;
+	background: #EEEEEE url(../img_common/game/bg_side.jpg) repeat-y 0px 0px;
+}
+/**コンテンツ193px：背景#eeeeee**/
+#mainBody-search {
+	width: 193px;
+	height: 47px;
+	background: #EEEEEE url(../img_common/game/bg_body.jpg) 0px 0px;
+}
+
+
+/**メニュー下コーポレートメニュー**/
+#coMenu {
+	padding-left: 12px;
+	background: #EEEEEE url(../img_common/game/bg_mainbody.jpg) repeat-y right top;
+}
+#coMenu p a.msj {
+	display: block;
+	width: 140px;
+	padding: 5px 0px 5px 16px;
+	text-align: left;
+	font-size: 80%;
+	color: #697487;
+	background: url(../img_common/game/arrow_msj.gif) no-repeat 0px center;
+}
+#coMenu p a.msj:hover  {
+	display: block;
+	width: 140px;
+	text-decoration: none;
+	background: url(../img_common/game/arrow_msj_r.gif) no-repeat 2px center;
+}
+
+
+/*****LeftMenu（無印が第三階層）****/
+
+#mainBody-Menu p {
+	margin: 0px auto;
+	text-align: left;
+	padding: 3px 0px 5px 23px;
+	font-size: 75%;
+	color: #FFFFFF;
+	background: url(../img_common/game/menu_line.jpg) no-repeat center bottom;
+}
+#mainBody-Menu p.titleIMG {
+	margin: 0px;
+	padding: 0px;
+}
+#mainBody-Menu p.ind2nd, #mainBody-Menu p.ind2ndAtv {
+	margin: 0px auto;
+	text-align: left;
+	padding: 3px 0px 5px 18px;
+	font-size: 75%;
+	color: #FFFFFF;
+	background: url(../img_common/game/menu_line.jpg) no-repeat center bottom;
+}
+
+#mainBody-Menu p.ind2ndAtv span {
+	display: block;
+	text-align: center;
+	color: #CCFF00;
+	background: url(../img_common/game/arrow_msj_a.gif) no-repeat 0px center;
+}
+#mainBody-Menu p span {
+	display: block;
+	text-align: center;
+	color: #EEEEEE;
+	background: url(../img_common/game/arrow_3rd_a.gif) no-repeat 0px center;
+}
+#mainBody-Menu p.ind2nd span {
+	display: block;
+	text-align: center;
+	color: #666666;
+	background: url(../img_common/game/arrow_3rd_off.gif) no-repeat 0px center;
+}
+#mainBody-Menu p a {
+	display: block;
+	width: 170px;
+	text-align: center;
+	color: #FFFFFF;
+	text-decoration: none;
+	background: url(../img_common/game/arrow_3rd.gif) no-repeat 0px center;
+}
+#mainBody-Menu p a:hover {
+	width: 170px;
+	display: block;
+	background: url(../img_common/game/arrow_3rd_r.gif) no-repeat 2px center;
+}
+#mainBody-Menu p a.pls {
+	display: block;
+	width: 175px;
+	background: url(../img_common/title_line_up/arrow_pls.gif) no-repeat 0px center;
+}
+#mainBody-Menu p a.pls:hover  {
+	display: block;
+	width: 175px;
+	background: url(../img_common/title_line_up/arrow_pls_r.gif) no-repeat 2px center;
+}
+
+#mainBody-Menu p a.cp {
+	display: block;
+	width: 175px;
+	background: url(../img_common/game/arrow_cp.gif) no-repeat 0px center;
+}
+#mainBody-Menu p a.cp:hover  {
+	display: block;
+	width: 175px;
+	background: url(../img_common/game/arrow_cp_r.gif) no-repeat 2px center;
+}
+
+
+
+/************トピック関連ブロック**************/
+/***親要素＞左右振り分け***/
+.blockLeft, .blockRight {
+	width: 369px;
+	float: left;
+}
+/***子要素***/
+.blockBannerLw3h1 {
+	width: 366px;
+	height: auto;
+	padding-bottom: 15px;
+	text-align: left;
+	float: left;
+	/**background: #FFFFFF url(../img_common/game/bg_topic.gif) no-repeat 0px 0px;**/
+}
+/***子要素＞左側***/
+.blockBannerLw2h1 {
+	width: 369px;
+	height: 122px;
+	text-align: left;
+	/**background: #FFFFFF url(../img_common/game/bg_topic.gif) no-repeat 0px 0px;**/
+	font-size: 80%;
+}
+.blockBannerLw2h2 {
+	width: 369px;
+	height: 244px;
+	/*float: right;*/
+	text-align: left;
+	background: #FFFFFF url(../img_common/game/bg_topic2.gif) no-repeat 0px bottom;
+	font-size: 80%;
+}
+.blockBannerLw2hnon {
+	width: 369px;
+	height: 100%;
+	/*float: right;*/
+	text-align: left;
+	background: #FFFFFF url(../img_common/game/bg_topic2.gif) no-repeat 0px bottom;
+	font-size: 80%;
+}
+.blockBannerLw1h2 {
+	width: 122px;
+	height: 244px;
+	float: left;
+	background: url(../img_common/game/3c_bg.gif) no-repeat left bottom;
+	font-size: 75%;
+}
+.blockBannerLw1h2L {
+	width: 125px;
+	height: 244px;
+	float: left;
+	background: url(../img_common/game/3c_bg.gif) no-repeat 3px bottom;
+	font-size: 75%;
+}
+#LineUpbannerL {
+	width: 369px;
+	height: 122px;
+	background-color: #FFFFFF;
+	clear: both;
+}
+/***子要素＞左側＞p要素***/
+.blockBannerLw1h2 p, .blockBannerLw2h1 p {
+	text-align: left;
+	padding: 0px 10px 0px 10px;
+}
+.blockBannerLw2h2 p, .blockBannerLw2hnon p, .blockBannerLw1h2L p {
+	text-align: left;
+	padding: 0px 10px 0px 13px;
+}
+
+#LineUpbannerL p {
+	text-align: left;
+	padding: 7px 0px 0px 10px;
+}
+
+
+
+/***子要素＞右側***/
+.blockBannerRw2h1 {
+	width: 369px;
+	height: 122px;
+	clear: both;
+	background: #FFFFFF url(../img_common/game/bg_topic.gif) no-repeat -3px 0px;
+	font-size: 80%;
+}
+.blockBannerRw2h2 {
+	width: 369px;
+	height: 244px;
+	/*float: right;*/
+	text-align: left;
+	background-color: #FFFFFF;
+	/*background: #FFFFFF url(../img_common/game/bg_topic2.gif) no-repeat -3px bottom;*/
+	font-size: 80%;
+}
+.blockBannerRw2h1s {
+	width: 369px;
+	height: 79px;
+	clear: both;
+	background: #FFFFFF url(../img_common/game/bg_panel_rw2h1.gif) no-repeat 0px 0px;
+	}
+#LineUpbannerR {
+	width: 369px;
+	height: 129px;
+	background-color: #FFFFFF;
+	clear: both;
+}
+/***子要素＞右側＞p要素***/
+.blockBannerRw2 p, .blockBannerRw2h1 p, .blockBannerRw2h2 p {
+	text-align: left;
+	padding: 0px 12px 0px 12px;
+}
+.blockBannerRw2h1s img {
+	float: left;
+}
+.blockBannerRw2h1s p {
+	text-align: left;
+	font-size: 80%;
+	padding: 10px 0px 0px 0px;
+}
+#LineUpbannerR p {
+	text-align: left;
+	padding: 14px 0px 0px 7px;
+}
+/* CSSハック
+------------------------------------------------------------ */
+#footer {
+	background-color:#009966;
+	clear: both;
+	font-size: 75%;
+	margin-top: 20px;
+	padding: 5px 0px 10px 0px;
+	background: url(../img_common/game/bg_footer.jpg) repeat-x 0px bottom;
+}
+#copyright {
+	padding: 10px 0px;
+	font-size: 10px;
+}
+
+
+/* CSSハック
+------------------------------------------------------------ */
+.at-clear {
+	clear: both;
+}
+#at-clear {
+	clear: both;
+}
+.at-clear-h {
+	clear: both;
+	width: 40px;
+	height: 1px;
+	/*background-color: #CC9900;--■■背景黄土色ー■■--*/
+}
+.clearfix:after {
+    content: "."; 
+    display: block; 
+    height: 0; 
+    clear: both; 
+    visibility: hidden;
+}
+
+.clearfix { display: inline-block; }
+
+/* Hides from IE-mac \*/
+* html .clearfix { height: 1%; }
+.clearfix { display: block; }
+/* End hide from IE-mac */

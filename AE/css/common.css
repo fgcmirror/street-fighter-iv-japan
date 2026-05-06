@@ -1,0 +1,177 @@
+﻿* {
+margin:0;
+padding:0;
+}
+
+body {
+text-align:center;
+font-family: 'メイリオ',Meiryo,'ＭＳ Ｐゴシック','ヒラギノ角ゴ Pro W3','Hiragino Kaku Gothic Pro', verdana, Helvetica,Arial, sans-serif;
+}
+
+p {
+color:#FFF;
+}
+
+img {
+border:none;
+}
+
+.red {
+font-weight:bold;
+color:#F00;
+}
+
+
+a {
+color:#FFF;
+text-decoration:underline;
+}
+
+a:visited {
+color:#FFF;
+text-decoration:underline;
+}
+
+a:hover {
+color:#F00;
+text-decoration:underline;
+}
+
+div#container {
+width:900px;
+margin:0px auto 20px auto;
+text-align:left;
+overflow: hidden;
+font-size:75%;
+}
+
+
+
+div#footer {
+clear:both;
+width: 100%;
+overflow: hidden;
+padding:20px 0px;
+}
+
+div#link {
+clear:both;
+width:100%;
+overflow: hidden;
+padding:10px 0px;
+text-align:center;
+}
+
+div.main_menu {
+float:left;
+width:700px;
+}
+.menu_btn {
+loat:left;
+margin:3px 0 0 2px;
+}
+.totop {
+clear:both;
+text-align:right;
+padding-top:15px;
+padding-right:50px;
+}
+p.caution {
+text-indent:-1em;
+padding-left:1em;
+font-size:80%;
+}
+.develop {
+clear:both;
+text-align:right;
+margin:6px;
+font-size:80%;
+color:#999;
+}
+div.main_menu ul#headerList li {
+float: left;
+text-indent: -9999px;
+margin-bottom:5px;
+width:225px;
+height:36px;
+list-style:none;
+} 
+div.main_menu ul#headerList li a {
+display: block;
+text-decoration: none;
+width:225px;
+height:36px;
+}
+ul#headerList li.menu_ae {
+background:url(../images/menu_ae.gif) center bottom no-repeat;
+}
+ul#headerList li.menu_ae a {
+background:url(../images/menu_ae.gif) center top no-repeat;
+}
+ul#headerList li.menu_3d {
+background:url(../images/menu_3d.gif) center bottom no-repeat;
+}
+ul#headerList li.menu_3d a {
+background:url(../images/menu_3d.gif) center top no-repeat;
+}
+ul#headerList li.menu_dojo {
+background:url(../images/menu_dojo.gif) center bottom no-repeat;
+}
+ul#headerList li.menu_dojo a {
+background:url(../images/menu_dojo.gif) center top no-repeat;
+}
+ul#headerList li.character {
+background:url(../images/menu_character.gif) center bottom no-repeat;
+}
+ul#headerList li.character a {
+background:url(../images/menu_character.gif) center top no-repeat;
+}
+ul#headerList li.system {
+background:url(../images/menu_system.gif) center bottom no-repeat;
+}
+ul#headerList li.system a {
+background:url(../images/menu_system.gif) center top no-repeat;
+}
+ul#headerList li.trailer {
+background:url(../images/menu_trailer.gif) center bottom no-repeat;
+}
+ul#headerList li.trailer a {
+background:url(../images/menu_trailer.gif) center top no-repeat;
+}
+ul#headerList li.blog {
+background:url(../images/menu_blog.gif) center bottom no-repeat;
+}
+ul#headerList li.blog a {
+background:url(../images/menu_blog.gif) center top no-repeat;
+}
+ul#headerList li.relation {
+background:url(../images/menu_relation.gif) center bottom no-repeat;
+}
+ul#headerList li.relation a {
+background:url(../images/menu_relation.gif) center top no-repeat;
+}
+div.main_menu ul#headerList li a:hover {
+background-position:center bottom;
+}
+
+address {
+font-style:normal;
+color:#555555;
+font-family:Arial, Helvetica, sans-serif;
+margin:3px auto;
+} 
+.under_menu {
+color:#333;
+padding:10px 0px 0px 170px;
+}
+.under_menu li {
+float:left;
+border-left:1px #666 solid;
+padding-left:15px;
+margin-left:15px;
+list-style:none;
+}
+.under_menu li a {
+color:#666;
+text-decoration:none;
+}

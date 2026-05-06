@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html>
+<head prefix="og: http://ogp.me/ns#">
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Cache-Control" content="no-cache">
+<meta http-equiv="Expires" content="-1">
+<meta http-equiv="imagetoolbar" content="no">
+<link rel="shortcut icon" href="/index_img/favicon.ico" />
+<meta name="copyright" content="Copyright (C) CAPCOM Co., Ltd. All rights reserved.">
+<meta name="author" content="CAPCOM" />
+<meta name="description" content="『ストリートファイターⅣ』シリーズ、ここに極まる！">
+<meta name="keywords" content="カプコン,CAPCOM,capcom,最新ゲーム,ゲームソフト,3DS,DS,Wii,Wii U,PSP,PS4,PS3,PS Vita,プレイステーション,Xbox One,Xbox 360,アクションゲーム">
+
+<!-- SP -->
+<meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon-precomposed" href="images/icon.png">
+<title>ULTRA STREET FIGHTER IV | カプコン 製品・サービス情報 | CAPCOM</title>
+
+<!-- OGP -->
+<meta property="og:title" content="ULTRA STREET FIGHTER IV | CAPCOM">
+<meta property="og:description" content="『ストリートファイターⅣ』シリーズ、ここに極まる！">
+<meta property="og:image" content="https://www.capcom.co.jp/product/img_sys/gameTitle/186_detailImg01.jpg">
+<meta property="og:url" content="http://www.capcom.co.jp/product/detail.php?id=186">
+
+<!-- Twitter-->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ULTRA STREET FIGHTER IV | CAPCOM">
+<meta name="twitter:description" content="『ストリートファイターⅣ』シリーズ、ここに極まる！">
+<meta name="twitter:image:src" content="https://www.capcom.co.jp/product/img_sys/gameTitle/186_detailImg01.jpg">
+
+<!--リッチスニペット-->
+<meta itemprop="name" content="ULTRA STREET FIGHTER IV | CAPCOM">
+<meta itemprop="description" content="『ストリートファイターⅣ』シリーズ、ここに極まる！">
+
+<!-- font -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Material+Icons|Noto+Sans+JP:400,500,700,900&amp;display=swap&amp;subset=japanese">
+
+<!-- css -->
+<link rel="stylesheet" href="/game/wp-content/themes/game/asset/common/css/reset.css">
+<link rel="stylesheet" href="/game/wp-content/themes/game/asset/common/css/style.css">
+<link rel="stylesheet" href="/game/wp-content/themes/game/asset/common/css/libs.css">
+
+<!-- jQuery -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
+
+<!-- include -->
+<script src="/game/wp-content/themes/game/asset/common/js/include.js"></script>
+
+<!--google Analytics -->
+<script>
+	(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+	(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+	m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+	})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+	ga('create', 'UA-25313305-1', 'capcom.co.jp');
+	ga('require', 'displayfeatures');
+	ga('require', 'linkid', 'linkid.js');
+	ga('send', 'pageview');
+</script>
+
+<!-- Remarketing -->
+<script src="https://www.capcom.co.jp/common/js/remarketing.js"></script>
+
+
+
+<!-- Google Tag Manager -->
+<script>
+if(!location.pathname.match(/^\/bio0hd|^\/biohd|^\/bioDL|^\/bhrev_ue|^\/rev2|^\/bioUC|^\/devil4se|^\/devilhd/)){
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-N64B5NL');
+}
+</script>
+<!-- End Google Tag Manager -->
+
+</head>
+
+
+
+<body class="games product detail" data-page="product">
+
+<!-- header -->
+<header class="portal-header" id="header" data-elem="fixedElem">
+    <script>
+        var dir = '/game/'
+        headerInc(dir);
+    </script>
+</header>
+
+<div id="wrapper">
+	<main class="conts">
+		<div class="conts-box" id="gametitle">
+			<div class="conts-box-inner">
+				<div class="ttl-box">
+					<h2 class="gametitle">ULTRA STREET FIGHTER IV</h2>
+					<ul class="pf-list">
+												<li class="pf">PS4</li>
+												<li class="pf">PS3</li>
+												<li class="pf">Xbox 360</li>
+												<li class="pf">Steam</li>
+											</ul>
+				</div>
+				<div class="store-btn hide-sp">
+					<div class="btn"><a href="#buy" data-handle="anchorLink" onclick="ga('send', 'event', 'searchDetail', 'scroll', 'buy')">
+												購入はこちら
+											</a></div>
+				</div>
+			</div>
+									<div class="swiper-container slide-list" id="screenShotSlider">
+			    <ul class="swiper-wrapper screenshot-list">
+																									<li class="swiper-slide slide">
+						<img src="https://www.capcom.co.jp/product/img_sys/gameTitle/186_detailImg01.jpg" alt="">
+					</li>
+															<li class="swiper-slide slide">
+						<img src="https://www.capcom.co.jp/product/img_sys/gameTitle/186_detailImg02.jpg" alt="">
+					</li>
+															<li class="swiper-slide slide">
+						<img src="https://www.capcom.co.jp/product/img_sys/gameTitle/186_detailImg03.jpg" alt="">
+					</li>
+																																											    </ul>
+			    <div class="swiper-pagination"></div>
+			</div>
+			<div class="hide-pc">
+				<div class="conts-box-inner">
+					<div class="store-btn">
+						<div class="btn"><a href="#buy" data-handle="anchorLink" onclick="ga('send', 'event', 'searchDetail', 'scroll', 'buy')">
+														購入はこちら
+													</a></div>
+					</div>
+				</div>
+			</div>
+					</div>
+		<div class="conts-box" id="detail">
+			<div class="conts-box-inner" id="overview">
+								<h3 class="read">『ストリートファイターⅣ』シリーズ、ここに極まる！</h3>
+								<div class="text-box">
+					<p>スパIVがウルトラに進化！！ ディカープリ、エレナ、ヒューゴー、ポイズン、ロレントの参戦で総勢44名にボリュームアップ！<br /><br />
+ゲームバランスの調整に加え、新ステージの追加など、その他、バトルを盛り上げる機能が充実！<br><br />
+<br><br></p><br />
+<div style="border: 1px solid #000; padding: 1.5em 2em;"><p style="text-align: center;margin-bottom: 0.5em;"><strong style="color: #014099">【Steam版ダウンロードコンテンツについて】</strong></p><br />
+	<p>現在、本ソフト(Steam版)のダウンロードコンテンツは販売を一時停止しております。<br>再開につきましては改めてお知らせいたします。[記：2021年7月26日]</p></div>
+				</div>
+							</div>
+			<div class="conts-box-inner" id="buy">
+				<h3 class="conts-ttl">
+										購入はこちら
+									</h3>
+				<div class="enclose-box">
+					<p class="thumb"><img src="https://www.capcom.co.jp/product/img_sys/gameTitle/186_listImg.png" alt="ULTRA STREET FIGHTER IV"></p>
+					<div class="detail">
+						<div class="detail-inner">
+							<h4 class="detail-gametitle">ULTRA STREET FIGHTER IV</h4>
+							<ul class="detail-spec-list">
+								<li>[対応ハード]PlayStation®4、PlayStation®3、Xbox 360、Steam</li>
+								<li>[発売日]2014年8月7日
+								</li>
+								<li>[ジャンル]対戦格闘</li>
+								<li>[プレイ人数]1～2人（オンライン時：2～8人）</li>
+								<li>[レーティング]CERO B（12才以上対象）</li>
+							</ul>
+						</div>
+						<ul class="detail-store-list">
+																																			<li class="store-btn store-btn-ps">
+															<div class="btn">
+									<a href="https://store.playstation.com/ja-jp/product/JP0102-CUSA02639_00-USF4XPS4X3PPXJPN" target="_blank" onclick="ga('send', 'event', 'SearchToStore', 'ULTRA STREET FIGHTER IV', 'PS4+PlayStation® Store')">
+										PlayStation® Store
+			          				</a>
+								</div>
+																					</li>
+																																																	</li>
+																																			</li>
+																																			<li class="store-btn store-btn-steam">
+															<div class="btn">
+									<a href="http://store.steampowered.com/app/45760/?snr=1_5_9__300" target="_blank" onclick="ga('send', 'event', 'SearchToStore', 'ULTRA STREET FIGHTER IV', 'Steam+Steam')">
+										Steam
+			          				</a>
+								</div>
+																					</li>
+													</ul>
+												<div class="rating">
+							<p><a href="http://www.capcom.co.jp/support/faq/platform_general_cs_general_036535.html" target="_blank">
+								<img src="https://www.capcom.co.jp/product/img_sys/ceroRating/3.gif" width="57" height="69" alt="CERO B（12才以上対象）">
+							</a></p>
+						</div>
+											</div>
+				</div>
+			</div>
+		</div>
+	</main>
+	<!--end-common_foote-->
+	<aside class="conts">
+		<script>
+			var dir = '/game/'
+			sitenaviInc(dir);
+		</script>
+	</aside>
+</div>
+<!-- footer -->
+<footer class="portal-footer" id="footer">
+  <script>
+		var dir = '/game/'
+		footerInc(dir);
+	</script>
+</footer>
+
+<!-- lib -->
+<script src="/game/wp-content/themes/game/asset/common/js/libs/swiper.min.js"></script>
+<script src="/game/wp-content/themes/game/asset/common/js/libs/jq.matchHeight.min.js"></script>
+<!-- js -->
+<script src="/game/wp-content/themes/game/asset/common/js/config.js"></script>
+<script src="/game/wp-content/themes/game/asset/common/js/page/product.js"></script>
+
+</body>
+</html>

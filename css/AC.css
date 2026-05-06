@@ -1,0 +1,437 @@
+@charset "utf-8";
+/* CSS Document */
+* {
+margin:0;
+padding:0;
+}
+body {
+color:#FFF;
+text-align:center;
+font-family: 'メイリオ',Meiryo,'ＭＳ Ｐゴシック','ヒラギノ角ゴ Pro W3','Hiragino Kaku Gothic Pro', verdana, Helvetica,Arial, sans-serif;
+background:url(../images/bg_ACrepeat.jpg) repeat-x #0a0a0a;
+}
+img {
+border:none;
+}
+.txt90 {
+font-size:90%;
+}
+.yellow {
+color:#FFFF66;
+}
+.red {
+color:#F00;
+}
+.pink {
+color:#F6C;
+}
+p.caution {
+text-indent:-1em;
+padding-left:1em;
+}
+div#back {
+	margin:0;
+	padding:0;
+background:url(../images/bg_AC.jpg) 50% top no-repeat;
+}
+div#container {
+width:900px;
+margin:0px auto;
+padding:0;
+text-align:left;
+overflow: hidden;
+background:url(../images/bg_ACcontents.jpg) repeat-y;
+font-size:75%;
+line-height:1.6;
+}
+div#left {
+float:left;
+width:160px;
+padding:0px 5px 0px 12px;
+
+}
+div#left img {
+float:left;
+}
+div#right {
+float:left;
+width:690px;
+padding:0px 15px 30px 15px;
+
+}
+div.board {
+background:url(../images/event_board.jpg);
+width:650px;
+margin:15px 0px;
+padding:10px 15px 20px 15px;
+border:solid 1px #666;
+}
+.event_t {
+font-size:75%;
+line-height:1.5;
+}
+.event_t td {
+padding:5px;
+}
+table.event {
+font-size:90%;
+line-height:1.6;
+width:600px;
+border:solid 3px #000;
+}
+.event td {
+padding:5px;
+border:solid 3px #000;
+}
+.glay {
+background:#666;
+}
+.black {
+background:#333;
+}
+a {
+color:#F00;
+text-decoration:underline;
+}
+
+a:visited {
+color:#F00;
+text-decoration:underline;
+}
+
+a:hover {
+color:#FFF;
+text-decoration:underline;
+}
+.totop {
+clear:both;
+text-align:right;
+padding-top:15px;
+padding-right:20px;
+}
+.totop a {
+color:#F00;
+text-decoration:underline;
+}
+.totop a:hover {
+color:#FFF;
+text-decoration:underline;
+}
+.totop a:visited {
+color:#F00;
+text-decoration:underline;
+}
+div#container ul {
+font-size:75%;
+line-height:1.4;
+padding-left:15px;
+}
+
+dd {
+text-indent:-1em;
+padding-left:1em;
+color:#FFC;
+}
+#gallery {
+clear:both;
+}
+#gallery p {
+text-align:left;
+}
+#gallery ul {
+list-style: none;
+}
+#gallery ul li {
+display: inline;
+float:left;
+height:160px;
+width:240px;
+margin-left:20px;
+margin-bottom:10px;
+}
+
+div#footer {
+clear:both;
+width: 100%;
+overflow: hidden;
+padding:20px 0px;
+}
+div#link {
+clear:both;
+width:100%;
+overflow: hidden;
+padding:10px 0px;
+text-align:center;
+}
+address {
+font-style:normal;
+color:#999999;
+font-family:Arial, Helvetica, sans-serif;
+margin:3px auto;
+font-size:75%;
+} 
+.spec {
+padding-left:10px;
+line-height:1.2;
+color:#CCC;
+}
+.spec_name {
+color:#666;
+}
+
+div.character_btn ul#headerList li {  
+float: left;
+text-indent: -9999px;
+margin-right:2px;
+margin-bottom:2px;
+width:75px;
+height:69px;
+list-style:none;
+} 
+div.character_btn ul#headerList li a {  
+display: block;
+text-decoration: none;
+width:75px;
+height:69px;
+}
+
+ul#headerList li.no {
+background:url(../images/btn_ch.gif) center bottom no-repeat;
+}
+ul#headerList li.no a {
+background:url(../images/btn_ch.gif) center top no-repeat;
+}
+ul#headerList li.yan {
+background:url(../images/btn_ch_yan.gif) center bottom no-repeat;
+}
+ul#headerList li.yan a {
+background:url(../images/btn_ch_yan.gif) center top no-repeat;
+}
+ul#headerList li.yun {
+background:url(../images/btn_ch_yun.gif) center bottom no-repeat;
+}
+ul#headerList li.yun a {
+background:url(../images/btn_ch_yun.gif) center top no-repeat;
+}
+ul#headerList li.all {
+background:url(../images/btn_ch_all.gif) center bottom no-repeat;
+}
+ul#headerList li.all a {
+background:url(../images/btn_ch_all.gif) center top no-repeat;
+}
+ul#headerList li.hakan {
+background:url(../images/btn_ch_hakan.gif) center bottom no-repeat;
+}
+ul#headerList li.hakan a {
+background:url(../images/btn_ch_hakan.gif) center top no-repeat;
+}
+ul#headerList li.gouki {
+background:url(../images/btn_ch_gouki.gif) center bottom no-repeat;
+}
+ul#headerList li.gouki a {
+background:url(../images/btn_ch_gouki.gif) center top no-repeat;
+}
+ul#headerList li.gouken {
+background:url(../images/btn_ch_gouken.gif) center bottom no-repeat;
+}
+ul#headerList li.gouken a {
+background:url(../images/btn_ch_gouken.gif) center top no-repeat;
+}
+ul#headerList li.gen {
+background:url(../images/btn_ch_gen.gif) center bottom no-repeat;
+}
+ul#headerList li.gen a {
+background:url(../images/btn_ch_gen.gif) center top no-repeat;
+}
+ul#headerList li.honda {
+background:url(../images/btn_ch_honda.gif) center bottom no-repeat;
+}
+ul#headerList li.honda a {
+background:url(../images/btn_ch_honda.gif) center top no-repeat;
+}
+ul#headerList li.feilong {
+background:url(../images/btn_ch_feilong.gif) center bottom no-repeat;
+}
+ul#headerList li.feilong a {
+background:url(../images/btn_ch_feilong.gif) center top no-repeat;
+}
+
+ul#headerList li.makoto {
+background:url(../images/btn_ch_makoto.gif) center bottom no-repeat;
+}
+ul#headerList li.makoto a {
+background:url(../images/btn_ch_makoto.gif) center top no-repeat;
+}
+ul#headerList li.ibuki {
+background:url(../images/btn_ch_ibuki.gif) center bottom no-repeat;
+}
+ul#headerList li.ibuki a {
+background:url(../images/btn_ch_ibuki.gif) center top no-repeat;
+}
+ul#headerList li.dudley {
+background:url(../images/btn_ch_dudley.gif) center bottom no-repeat;
+}
+ul#headerList li.dudley a {
+background:url(../images/btn_ch_dudley.gif) center top no-repeat;
+}
+
+ul#headerList li.balrog {
+background:url(../images/btn_ch_balrog.gif) center bottom no-repeat;
+}
+ul#headerList li.balrog a {
+background:url(../images/btn_ch_balrog.gif) center top no-repeat;
+}
+ul#headerList li.guile {
+background:url(../images/btn_ch_guile.gif) center bottom no-repeat;
+}
+ul#headerList li.guile a {
+background:url(../images/btn_ch_guile.gif) center top no-repeat;
+}
+ul#headerList li.dhalsim {
+background:url(../images/btn_ch_dhalsim.gif) center bottom no-repeat;
+}
+ul#headerList li.dhalsim a {
+background:url(../images/btn_ch_dhalsim.gif) center top no-repeat;
+}
+
+ul#headerList li.sakura {
+background:url(../images/btn_ch_sakura.gif) center bottom no-repeat;
+}
+ul#headerList li.sakura a {
+background:url(../images/btn_ch_sakura.gif) center top no-repeat;
+}
+ul#headerList li.rose {
+background:url(../images/btn_ch_rose.gif) center bottom no-repeat;
+}
+ul#headerList li.rose a {
+background:url(../images/btn_ch_rose.gif) center top no-repeat;
+}
+ul#headerList li.zangief {
+background:url(../images/btn_ch_zangief.gif) center bottom no-repeat;
+}
+ul#headerList li.zangief a {
+background:url(../images/btn_ch_zangief.gif) center top no-repeat;
+}
+ul#headerList li.blanka {
+background:url(../images/btn_ch_blanka.gif) center bottom no-repeat;
+}
+ul#headerList li.blanka a {
+background:url(../images/btn_ch_blanka.gif) center top no-repeat;
+}
+ul#headerList li.bison {
+background:url(../images/btn_ch_bison.gif) center bottom no-repeat;
+}
+ul#headerList li.bison a {
+background:url(../images/btn_ch_bison.gif) center top no-repeat;
+}
+ul#headerList li.abel {
+background:url(../images/btn_ch_abel.gif) center bottom no-repeat;
+}
+ul#headerList li.abel a {
+background:url(../images/btn_ch_abel.gif) center top no-repeat;
+}
+ul#headerList li.seth {
+background:url(../images/btn_ch_seth.gif) center bottom no-repeat;
+}
+ul#headerList li.seth a {
+background:url(../images/btn_ch_seth.gif) center top no-repeat;
+}
+ul#headerList li.vega {
+background:url(../images/btn_ch_vega.gif) center bottom no-repeat;
+}
+ul#headerList li.vega a {
+background:url(../images/btn_ch_vega.gif) center top no-repeat;
+}
+ul#headerList li.guy {
+background:url(../images/btn_ch_guy.gif) center bottom no-repeat;
+}
+ul#headerList li.guy a {
+background:url(../images/btn_ch_guy.gif) center top no-repeat;
+}
+ul#headerList li.cody {
+background:url(../images/btn_ch_cody.gif) center bottom no-repeat;
+}
+ul#headerList li.cody a {
+background:url(../images/btn_ch_cody.gif) center top no-repeat;
+}
+ul#headerList li.adon {
+background:url(../images/btn_ch_adon.gif) center bottom no-repeat;
+}
+ul#headerList li.adon a {
+background:url(../images/btn_ch_adon.gif) center top no-repeat;
+}
+ul#headerList li.dan {
+background:url(../images/btn_ch_dan.gif) center bottom no-repeat;
+}
+ul#headerList li.dan a {
+background:url(../images/btn_ch_dan.gif) center top no-repeat;
+}
+ul#headerList li.fuerte {
+background:url(../images/btn_ch_el_fuerte.gif) center bottom no-repeat;
+}
+ul#headerList li.fuerte a {
+background:url(../images/btn_ch_el_fuerte.gif) center top no-repeat;
+}
+ul#headerList li.rufus {
+background:url(../images/btn_ch_rufus.gif) center bottom no-repeat;
+}
+ul#headerList li.rufus a {
+background:url(../images/btn_ch_rufus.gif) center top no-repeat;
+}
+ul#headerList li.chunli {
+background:url(../images/btn_ch_chunli.gif) center bottom no-repeat;
+}
+ul#headerList li.chunli a {
+background:url(../images/btn_ch_chunli.gif) center top no-repeat;
+}
+ul#headerList li.cammy {
+background:url(../images/btn_ch_cammy.gif) center bottom no-repeat;
+}
+ul#headerList li.cammy a {
+background:url(../images/btn_ch_cammy.gif) center top no-repeat;
+}
+ul#headerList li.viper {
+background:url(../images/btn_ch_viper.gif) center bottom no-repeat;
+}
+ul#headerList li.viper a {
+background:url(../images/btn_ch_viper.gif) center top no-repeat;
+}
+ul#headerList li.sagat {
+background:url(../images/btn_ch_sagat.gif) center bottom no-repeat;
+}
+ul#headerList li.sagat a {
+background:url(../images/btn_ch_sagat.gif) center top no-repeat;
+}
+ul#headerList li.ryu {
+background:url(../images/btn_ch_ryu.gif) center bottom no-repeat;
+}
+ul#headerList li.ryu a {
+background:url(../images/btn_ch_ryu.gif) center top no-repeat;
+}
+ul#headerList li.ken {
+background:url(../images/btn_ch_ken.gif) center bottom no-repeat;
+}
+ul#headerList li.ken a {
+background:url(../images/btn_ch_ken.gif) center top no-repeat;
+}
+ul#headerList li.dj {
+background:url(../images/btn_ch_dj.gif) center bottom no-repeat;
+}
+ul#headerList li.dj a {
+background:url(../images/btn_ch_dj.gif) center top no-repeat;
+}
+ul#headerList li.juri {
+background:url(../images/btn_ch_juri.gif) center bottom no-repeat;
+}
+ul#headerList li.juri a {
+background:url(../images/btn_ch_juri.gif) center top no-repeat;
+}
+ul#headerList li.hawk {
+background:url(../images/btn_ch_hawk.gif) center bottom no-repeat;
+}
+ul#headerList li.hawk a {
+background:url(../images/btn_ch_hawk.gif) center top no-repeat;
+}
+div.character_btn ul#headerList li a:hover {
+background-position:center bottom;
+}

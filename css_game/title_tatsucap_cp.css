@@ -1,0 +1,242 @@
+@charset "utf-8";
+/*コンテンツ関連CSS
+------------------------------------------------------------ */
+
+body {
+	margin: 0px;
+	background: url(../img_common/bg_repeat.jpg) repeat center top;
+	text-align: center;
+}
+#mainBodyBTT {
+	background: url(../img_common/bg.jpg) no-repeat center top;
+}
+.menuBottImg {
+	padding: 450px 0px 0px 0px;
+}
+
+/************************コンテンツ全体枠************************************/
+
+
+/**本体941px：背景左メニュー右側ドロップシャドウ**/
+
+#mainBodyBG {
+	width: 941px;
+	background: #EEEEEE url(../img_common/common/bg_mainbody.jpg) repeat-y 0px 0px;
+	margin: auto;
+	clear: both;
+}
+/**本体941px：背景左メニュードロップシャドウＲに消えるドロップシャドウ**/
+#mainBody {
+	width: 941px;
+	background: url(../img_common/common/bg_body_left.jpg) no-repeat 0px bottom;
+	margin: auto;
+}
+/**コンテンツ748px：背景グリッド**/
+#mainBody-Contents {
+	float: right;
+	width: 748px;
+	text-align: center;
+	background: #EEEEEE url(../img_common/common/bg_panel.jpg) repeat-y 0px 182px;
+}
+/**コンテンツ193px：背景パネル**/
+#mainBody-Left {
+	float: left;
+	width: 193px;
+	text-align: left;
+	background: #EEEEEE url(../img_common/common/bg_side.jpg) repeat-y 0px 0px;
+}
+/**コンテンツ193px：背景#eeeeee**/
+#mainBody-search {
+	width: 193px;
+	height: 47px;
+	background: #000000 url(../img_common/common/bg_body.jpg) 0px 0px;
+}
+
+
+/***表示枠関連***/
+
+.blockRight ul {
+	list-style: none;
+}
+.txtBlock {
+	font-size: 75%;
+	padding: 10px 20px 0px 20px;
+	line-height:160%;
+}
+.pComent {
+	padding: 25px 110px;
+	text-align: left;
+	font-size: 75%;
+	color: #666666;
+	background: url(../img_common/common/cero.gif) no-repeat 60px center;
+}
+.pComent2 {
+	padding: 25px 110px;
+	text-align: left;
+	font-size: 85%;
+	color: #333333;
+}
+.pComent2 strong {
+	color: #CC0000;
+}
+.pComent2 img {
+	float: left;
+}
+#footer {
+	background-color:#009966;
+	clear: both;
+	font-size: 75%;
+	margin-top: 20px;
+	padding: 5px 0px 10px 0px;
+	background: url(../img_common/game/bg_footer.jpg) repeat-x 0px bottom;
+}
+#copyright {
+	padding:0px 25px;
+	font-size: 60%;
+}
+.totop {
+	text-align:right;
+	padding: 0px 50px;
+}
+.whfEventTitle {
+width:688px;
+background-color:#eeeeee;
+border-bottom:#0000FF 2px solid;
+margin:15px 0 10px 0;
+padding:5px 0 5px 15px;
+font-size:16px;
+font-weight:bold;
+clear:both;
+line-height:130%;
+}
+h4{
+width:344px;
+font-weight:bold;
+font-size:14px;
+margin:0;
+padding:0;
+}
+p.event_whf{
+margin:3px 0 0 40px;
+line-height:2em;
+font-size:12px;
+}
+
+p.whf_game{
+margin:3px 0 0 7px;
+line-height:1.3em;
+font-size:12px;
+}
+p.whf_rock{
+margin:3px 20px 0 0px;
+padding:5px 5px 5px 10px;
+line-height:1.8em;
+font-size:12px;
+background:#FFFFCC;
+}
+a:hover{
+text-decoration:none;
+}
+.titlebox{
+width:344px;
+height:auto;
+overflow:hidden;
+margin:5px 0 10px 0;
+float:left;
+}
+.titlebox_left{
+width:344px;
+height:auto;
+overflow:hidden;
+margin:5px 0 10px 0;
+padding-right:8px;
+float:left;
+border-right:1px solid #cccccc;
+}
+.titlebox_right{
+width:344px;
+height:auto;
+overflow:hidden;
+margin:5px 0 10px 0;
+padding-left:8px;
+float:left;
+}
+.titlemhhc{
+width:240px;
+height:auto;
+overflow:hidden;
+margin:5px 0 10px 0;
+float:left;
+}
+.copyright{
+font-size:10px;
+color:#999999;
+}
+.whf_title{
+font-size:12px;
+font-weight:bold;
+color:#3366CC;
+}
+#linUp {
+border-top:1px solid #cccccc;
+width:700px;
+padding-bottom:8px;
+height:1px;
+}
+.EVENTCENTERwhf {
+text-align:left;
+padding-left:16px;
+font-size: 75%;
+}
+.titlecard{
+width:240px;
+height:auto;
+overflow:hidden;
+margin:5px 0 10px 0;
+float:left;
+}
+.rock_class {
+color:#FFFFFF;
+background:#000066;
+padding:5px;
+margin-right:27px;
+font-weight:bold;
+}
+.rock_class2 {
+color:#FFFFFF;
+background:#000066;
+padding:5px;
+margin-right:20px;
+font-weight:bold;
+}
+#rock_class_exp {
+line-height:2em;
+font-size:12px;
+padding:5px 5px 5px 10px;
+margin-right:27px;
+background:#FFFFCC;
+}
+#rock_tyui_exp {
+line-height:2em;
+font-size:12px;
+padding:5px 20px 5px 20px;
+margin:0px 70px 0px 45px;
+background:#effbff;
+border:1px solid #990000;
+}
+.denpa3{
+float:right;
+padding-right:80px;
+}
+.ryuseimain{
+float:right;
+padding-right:90px;
+}
+h6 {
+font-size:120%;
+color:#FF0000;
+}
+.hagaki {
+padding:5px 0px 15px 0px;
+margin:0px;
+}

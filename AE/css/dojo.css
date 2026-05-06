@@ -1,0 +1,91 @@
+@charset "UTF-8";
+/* CSS Document */
+body {
+background:url(../images/bg_dan.jpg) 50% 30px no-repeat #0a0a0a;
+}
+div#logo {
+padding:0;
+margin:0;
+height:150px;
+}
+.capcom {
+float:right;
+margin-top:5px;
+}
+.sf4 {
+margin:0px;
+float:left;
+}
+.ps3 {
+margin-top:8px;
+margin-left:10px;
+float:left;
+}
+.xbox {
+margin-left:10px;
+margin-top:5px;
+float:left;
+}
+div.btn_dojo {
+width:900px;
+}
+div.main {
+float:left;
+clear:both;
+width:898px;
+border:solid #333 1px;
+background:url(../images/bg_dojomain.jpg) repeat-y #000;
+}
+div.dan {
+background:url(../images/dojo_dan.jpg) no-repeat;
+height:108px;
+margin-top:15px;
+padding-top:15px;
+padding-left:220px;
+padding-right:60px;
+}
+div.dan p {
+color:#333;
+line-height:1.6;
+}
+div.sakura {
+background:url(../images/dojo_sakura.jpg) no-repeat;
+height:142px;
+margin-top:15px;
+padding-top:15px;
+}
+p.sakura {
+margin:0px 10px 0px 260px;
+color:#333;
+line-height:1.6;
+height:65px;
+}
+p.jimmy {
+margin:15px 10px 0px 230px;
+color:#333;
+line-height:1.6;
+}
+div.thumb3 {
+padding:15px 73px 5px 73px;;
+}
+div.thumb2 {
+padding:10px 160px 0px 160px;;
+}
+div.thumb3 img {
+margin:5px;
+}
+div.thumb2 img {
+margin:15px;
+}
+p.exp {
+text-indent:-2em;
+padding-left:2em;
+}
+div.words {
+margin:15px 50px;
+padding:10px 20px;
+background:url(../images/bg_dojotxt.jpg);
+}
+div.words p {
+line-height:1.6;
+}

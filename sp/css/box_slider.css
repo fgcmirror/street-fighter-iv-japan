@@ -1,0 +1,297 @@
+@charset "utf-8";
+
+
+
+/*-------------- スクリーン ------------------*/
+
+
+
+
+
+.slide_block{
+
+	width:320px;
+
+	height:180px;
+
+	margin:0 auto;
+
+	text-align:left;
+
+	padding:0;
+
+	position:relative;
+
+	overflow:hidden;
+
+}
+
+
+
+.slide_block a{
+
+	-webkit-tap-highlight-color: rgba(0,0,0,0);
+
+}
+
+
+
+ul.slide_box{
+
+	position:absolute;
+
+	top:0;
+
+	left:0;
+
+	z-index: 30;
+
+}
+
+
+
+ul.slide_box li{
+
+	width:320px;
+
+	height:122px;
+
+	float:left;
+
+	overflow:hidden;
+
+	font-size:0.8em;
+
+}
+
+
+
+ul.slide_box li p{
+
+	height:120px;
+
+	border:solid 1px #555;
+
+	overflow:hidden;
+
+}
+
+
+
+ul.slide_box li a{
+
+	width:100%;
+
+	height:120px;
+
+	display:block;
+
+	text-decoration:none;
+
+	position:relative;
+
+}
+
+
+
+ul.slide_box li .thm{
+
+	width:120px;
+
+	height:120px;
+
+	float:left;
+
+}
+
+
+
+ul.slide_box li .txt{
+
+	display:block;
+
+	margin:0 0 0 128px;
+
+	color:#f00;
+
+}
+
+
+
+
+
+ul.slide_box li .title{
+
+	display:block;
+
+	padding:6px 0 0 0;
+
+	margin:0 2px 0 0;
+
+	color:#f00;
+
+}
+
+
+
+ul.slide_box li .cnt{
+
+	display:block;
+
+	padding:4px 0 0 0;
+
+	margin:4px 2px 0 0;
+
+	border-top:solid 1px #555;
+
+	color:#fff;
+
+}
+
+
+
+ul.slide_box li .more{
+
+	display: block;
+
+	line-height:1.2em;
+
+	position: absolute;
+
+	bottom: 0;
+
+	right: 0;
+
+	padding: 2px;
+
+	background-color: #900;
+
+	color: #fff;
+
+	text-align: center;
+
+}
+
+
+
+/*-------------- メニュー ------------------*/
+
+
+
+.slide_menu{	
+
+	width:150px;
+
+	padding:145px 0 0 0;
+
+	margin:0 auto 20px auto;
+
+	overflow:hidden;
+
+	position:relative;
+
+	z-index:20;
+
+}
+
+
+
+.slide_menu li{
+
+	width:100%;
+
+	height:auto;
+
+	float:left;
+
+	text-align:center;
+
+}
+
+
+
+.slide_menu li a{
+
+	display:block;
+
+	color:#333;
+
+	margin:0 auto 0 auto;
+
+	width:100%;
+
+	height:22px;
+
+	background-image:url(../images/slide_menu_bg_off.jpg);
+
+	background-repeat:no-repeat;
+
+	background-position:center top;
+
+}
+
+
+
+.slide_menu li a.current{
+
+	background-image:url(../images/slide_menu_bg_on.jpg);
+
+}
+
+
+
+
+
+
+
+
+
+/*-------------- ボタン ------------------*/
+
+
+
+.slide_btn{
+
+	width:100%;
+
+	margin:0 auto 0 auto;
+
+	position:absolute;
+
+	bottom:0;
+
+	left:0;
+
+	overflow:hidden;
+
+	z-index:10;
+
+}
+
+
+
+.slide_btn .slide_next{
+
+	width:30%;
+
+	float:right;
+
+	text-align:right;
+
+	padding:0 0 0 0;
+
+}
+
+
+
+.slide_btn .slide_prev{
+
+	width:30%;
+
+	float:left;
+
+	text-align:left;
+
+	padding:0 0 0 0;
+
+}
